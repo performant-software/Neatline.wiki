@@ -2,13 +2,11 @@
 
 ## Apache2
 
-```
-$ sudo apt-get install libapache2-mod-vhost-hash-alias
-```
-
 In `/etc/apache2/sites-available/neatlines`
 
 ```
+ServerTokens Prod
+
 <VirtualHost *:80>
     ServerAdmin [admin@email.com]
 
@@ -29,4 +27,10 @@ In `/etc/apache2/sites-available/neatlines`
     CustomLog ${APACHE_LOG_DIR}/neatline_access.log
     
 </VirtualHost>
+```
+
+Enable the vhosts:
+
+```
+$ sudo a2ensite neatlines
 ```
