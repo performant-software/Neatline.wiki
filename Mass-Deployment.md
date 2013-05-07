@@ -34,3 +34,6 @@ Enable the vhosts:
 ```
 $ sudo a2ensite neatlines
 ```
+
+# More Information
+* https://httpd.apache.org/docs/2.2/vhosts/mass.html
