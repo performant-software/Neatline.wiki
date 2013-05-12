@@ -4,7 +4,7 @@ This new architecture makes it easier to mix-and-match just the combination of f
 
 To get started:
 
-1. Download the .zip archives for the three plugins.
+1. Download the ```.zip``` archives for the three plugins.
 2. Unpack the archives, and move the three folders into the /plugins directory of your Omeka 2.x installation.
 3. In the Omeka admin, go to the **Plugins** tab. You should see listings for the three new plugins.
 4. Install Neatline first, then NeatlineSimile and NeatlineWaypoints (which require Neatline to be installed).
