@@ -18,4 +18,4 @@ To get started:
 
   ```background.php.path = "/Applications/MAMP/bin/php/php5.4.4/bin/php"```
 
-**Equally Important**: Let us know what you think! We're going to be pushing out a series of alpha releases over the course of the next couple weeks in pretty rapid succession, and we're really keen to get feedback about the new features before cutting off a stable 2.0 release. If you find a bug, or think of a feature that you'd like, be sure to file a report on the [issue tracker](https://github.com/scholarslab/Neatline/issues).
+**Equally Important**: Let us know what you think! We're going to be pushing out a series of alpha releases over the course of the next couple weeks in pretty rapid succession, and we're really keen to get feedback about the new features before cutting off a stable 2.0 release. If you find a bug, or think of a feature that you'd like to see included, be sure to file a report on the [issue tracker](https://github.com/scholarslab/Neatline/issues).
