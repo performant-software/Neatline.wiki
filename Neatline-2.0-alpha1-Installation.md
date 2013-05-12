@@ -9,5 +9,5 @@ To get started:
 3. In the Omeka admin, go to the **Plugins** tab. You should see listings for the three new plugins.
 4. Install Neatline first, then NeatlineSimile and NeatlineWaypoints (which require Neatline to be installed).
 5. Once the installation is complete, click on the **Neatline** tab in the vertical navigation on the left of the screen.
-6. Get started with a new exhibit by clicking **Create an Exhibit***.
+6. Get started with a new exhibit by clicking the green **Create an Exhibit** button.
 7. Let us know your thoughts!
