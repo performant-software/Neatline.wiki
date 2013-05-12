@@ -10,3 +10,10 @@ To get started:
 4. Install Neatline first, then NeatlineSimile and NeatlineWaypoints (which require Neatline to be installed).
 5. Once the installation is complete, click on the **Neatline** tab in the vertical navigation on the left of the screen.
 6. Get started with a new exhibit by clicking the green **Create an Exhibit** button.
+
+**Important**: Depending on your server environment, you may have to set the PHP path for background processes in the Omeka ```config.ini``` file. This is usually unnecessary, but if your Omeka installation is using something other than the default installation of PHP on your system, you'll need to set the path directly (for example, this is the case if you're running Omeka locally in MAMP).
+
+1. Open the ```application/config/config.ini``` file in your Omeka installation.
+2. Scroll down to the ```background.php.path``` entry. Enter in the location of the PHP executable that's being used to run Omeka. For example, if you're using MAMP, this would look like:
+
+  ```background.php.path = "/Applications/MAMP/bin/php/php5.4.4/bin/php"```
