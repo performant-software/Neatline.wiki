@@ -6,4 +6,4 @@ To get started:
 2. Unpack the archives, and move the three folders into the /plugins directory of your Omeka 2.x installation.
 3. In the Omeka admin, go to the **Plugins** tab. You should see listings for the three new plugins.
 4. Install Neatline first, then NeatlineSimile and NeatlineWaypoints (which require Neatline to be installed).
-5. Once the installation is complete, you should see a new tab labelled "Neatline" at the bottom of the vertical navigation on the left of the screen.
+5. Once the installation is complete, you should see a tab labelled "Neatline" in the vertical navigation on the left of the screen.
