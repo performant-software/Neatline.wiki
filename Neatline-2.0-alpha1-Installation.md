@@ -1,4 +1,6 @@
-Welcome to Neatline 2.0! In the new version we've split apart the functionality that was bundled together in the first release of Neatline into three separate plugins: Neatline, which houses the core content management system and map-making toolkit; NeatlineSimile, which adds the SIMILE Timeline widget; and NeatlineWaypoints, which adds a sortable list of waypoints (the analog of the "Items Browser" widget from the first version).
+Welcome to Neatline 2.0! In the new version we've split apart the functionality that was bundled together in the first release of Neatline into three separate plugins: Neatline, which houses the core content management system and map-making toolkit; NeatlineSimile, which adds the SIMILE Timeline widget; and NeatlineWaypoints, which adds a sortable list of waypoints.
+
+This new architecture makes it easier to mix-and-match just the combination of features that's needed for a project, and it also makes it possible for developers to more easily implement custom functionality for specific projects.
 
 To get started:
 
