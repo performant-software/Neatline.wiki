@@ -1,4 +1,3 @@
-This is a place for running notes on the development of the Neatline plugin for Omeka.
+# Welcome to Neatline!
 
-## Known Issues
-If you rely on Google's [mod_pagespeed](https://developers.google.com/speed/pagespeed/mod), this can cause some issues with the Simile Timeline widget. Because of the way in which timeline implements loading its files, the default configuration of `mod_pagespeed` will rewrite the URL incorrectly. There's [probably a filter for this](https://developers.google.com/speed/docs/mod_pagespeed/config_filters), and if you figure out which one it is, let us know!
+This guide is designed to be a comprehensive introduction to the Neatline project. We'll walk through the basic steps of installing and configuring Neatline, creating exhibits and records, importing items from your Omeka collection, and publishing your projects to the web. Toward the end, we'll also discuss some more advanced and techniques that can be used to modify Neatline's built-in feature set - adding custom base layers, creating custom themes for individual exhibits, and using a Neatline-flavored dialect of CSS to manage large collections of geospatial information.
