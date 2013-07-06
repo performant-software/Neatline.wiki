@@ -9,26 +9,28 @@ As you read through the documentation, if you find anything that's unclear, inco
 ## Documentation Index
 
   - **Getting Started**
-    - What is Neatline?
-    - Neatline Architecture
-    - Installing Neatline
-    - Upgrading to Neatline 2.0
+    - [What is Neatline?](https://github.com/scholarslab/Neatline/blob/develop/docs/what-is-neatline.md)
+    - [Neatline Architecture](https://github.com/scholarslab/Neatline/blob/develop/docs/neatline-from-10000-meters.md)
+    - [Installing Neatline](https://github.com/scholarslab/Neatline/blob/develop/docs/installing-neatline.md)
+    - [Upgrading to Neatline 2.0](https://github.com/scholarslab/Neatline/blob/develop/docs/upgrading-to-v2.md)
   - **Working with Exhibits**
-    - Exhibits Overview
-    - Creating New Exhibits
-    - Managing Exhibits
-    - Managing User Permissions
+    - [Exhibits Overview](https://github.com/scholarslab/Neatline/blob/develop/docs/exhibits-overview.md)
+    - [Creating New Exhibits](https://github.com/scholarslab/Neatline/blob/develop/docs/creating-exhibits.md)
+    - [Managing Exhibits](https://github.com/scholarslab/Neatline/blob/develop/docs/managing-exhibits.md)
+    - [Managing User Permissions](https://github.com/scholarslab/Neatline/blob/develop/docs/user-permissions.md)
   - **Working with Records**
-    - Records Overview
-    - Creating New Records
-    - Adding Text Content
-    - Adding Vector Annotations
-    - Editing Groups
-    - Editing Colors
-    - Editing Opacities
-    - Editing Dimensions
-    - Editing Dates
-    - Editing Imagery
-    - Editing Visibility
-    - Searching Records
-    - Using Neatline Stylesheets
+    - [Records Overview](https://github.com/scholarslab/Neatline/blob/develop/docs/records-overview.md)
+    - [Creating New Records](https://github.com/scholarslab/Neatline/blob/develop/docs/creating-records.md)
+    - [Adding Text Content](https://github.com/scholarslab/Neatline/blob/develop/docs/text-tab.md)
+    - [Drawing Vector Annotations](https://github.com/scholarslab/Neatline/blob/develop/docs/map-tab-drawing-geometry.md)
+    - [Editing Vector Annotations](https://github.com/scholarslab/Neatline/blob/develop/docs/map-tab-editing-geometry.md)
+    - [Importing SVG Documents](https://github.com/scholarslab/Neatline/blob/develop/docs/map-tab-importing-svg.md)
+    - [Editing Groups](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-groups.md)
+    - [Editing Colors](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-colors.md)
+    - [Editing Opacities](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-opacities.md)
+    - [Editing Dimensions](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-dimensions.md)
+    - [Editing Dates](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-dates.md)
+    - [Editing Imagery](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-imagery.md)
+    - [Editing Visibility](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-visibility.md)
+    - [Searching Records](https://github.com/scholarslab/Neatline/blob/develop/docs/searching-records.md)
+    - [Using Neatline Stylesheets](https://github.com/scholarslab/Neatline/blob/develop/docs/neatline-stylesheets.md)
