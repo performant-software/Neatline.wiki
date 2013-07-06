@@ -6,7 +6,7 @@ This guide is designed to be a comprehensive introduction to the Neatline projec
 
 As you read through the documentation, if you find anything that's unclear, incomplete, or incorrect be sure to file a support ticket on the project's [issue tracker](https://github.com/scholarslab/Neatline/issues) on GitHub, and we'll do our best to fix the problem!
 
-## Documentation Index
+## Reference Documentation
 
   - **Getting Started**
     - [What is Neatline?](https://github.com/scholarslab/Neatline/blob/develop/docs/what-is-neatline.md)
