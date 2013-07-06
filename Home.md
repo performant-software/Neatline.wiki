@@ -31,6 +31,6 @@ As you read through the documentation, if you find anything that's unclear, inco
     - [Editing Dimensions](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-dimensions.md)
     - [Editing Dates](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-dates.md)
     - [Editing Imagery](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-imagery.md)
-    - [Editing Visibility](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-visibility.md)
+    - [Editing Visibility](https://github.com/scholarslab/Neatline/blob/develop/docs/style-tab-visibilty.md)
     - [Searching Records](https://github.com/scholarslab/Neatline/blob/develop/docs/searching-records.md)
     - [Using Neatline Stylesheets](https://github.com/scholarslab/Neatline/blob/develop/docs/neatline-stylesheets.md)
