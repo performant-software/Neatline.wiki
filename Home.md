@@ -24,6 +24,7 @@ As you read through the documentation, if you find anything that's unclear, inco
     - [Adding Text Content](http://docs.neatline.org/text-tab.html)
     - [Drawing Vector Annotations](http://docs.neatline.org/map-tab-drawing-geometry.html)
     - [Editing Vector Annotations](http://docs.neatline.org/map-tab-editing-geometry.html)
+    - [Entering WKT](https://github.com/scholarslab/Neatline/wiki/Entering-WKT)
     - [Importing SVG Documents](http://docs.neatline.org/map-tab-importing-svg.html)
     - [Editing Groups](http://docs.neatline.org/style-tab-groups.html)
     - [Editing Colors](http://docs.neatline.org/style-tab-colors.html)
