@@ -1,7 +1,7 @@
 # Neatline Local Development Meetings
 
 ## 12 September, 2018
-Performant meeting has postponed until Thursday, September 13, 11am. Will know more about the release candidate after that time, as well as needs for updated documentation for Omeka S.
+Performant meeting was postponed until Thursday, September 13, 11am. Will know more about the release candidate after that time, as well as needs for updated documentation for Omeka S.
 
 Beth has created a spreadsheet of Omeka forum questions re: Neatline
 URL: https://docs.google.com/spreadsheets/d/1UbDDDUFQi9mk0u_tki_nF0PQz8n1q-GxaNXdIgoe85Q/edit#gid=0
